@@ -1,0 +1,6 @@
+source leaprc.gaff
+mods = loadamberparams PCL.frcmod
+BPH = loadmol2 PCL.mol2  
+saveoff BPH PCL.lib 
+saveamberparm BPH PCL.prmtop PCL.inpcrd
+quit 

@@ -1,0 +1,16 @@
+source leaprc.protein.ff14SB
+source leaprc.gaff
+source leaprc.water.tip3p
+loadamberparams PCL.frcmod
+loadoff PCL.lib
+pro = loadpdb MrCut3.pdb
+bond pro.81.SG pro.6.SG
+bond pro.140.SG pro.147.SG
+PCL = loadmol2 PCL.mol2
+com = combine {pro PCL}
+solvatebox com TIP3PBOX 12.0
+charge com
+addions com Na+ 0 
+saveamberparm com complexo.prmtop complexo.inpcrd
+savepdb com complexo.pdb
+quit

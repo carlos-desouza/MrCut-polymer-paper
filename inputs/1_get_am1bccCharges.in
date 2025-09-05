@@ -1,0 +1,2 @@
+antechamber -i PCL.pdb -fi pdb -o PCL.mol2 -fo mol2 -c bcc -s 2 -nc -1 &&
+parmchk2 -i PCL.mol2 -o PCL.frcmod -f mol2 
